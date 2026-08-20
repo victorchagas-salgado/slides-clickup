@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidade — Slides ↔ ClickUp Live Panel</title>
+    <style>
+      body {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 20px 80px;
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1c1e26;
+      }
+      h1 { font-size: 26px; margin-bottom: 4px; }
+      h2 { font-size: 18px; margin-top: 32px; }
+      .meta { color: #6b7180; font-size: 14px; margin-top: 0; }
+      code { background: #f1f2f6; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+      ul { padding-left: 22px; }
+      li { margin-bottom: 6px; }
+      .box {
+        background: #f6f7fb;
+        border-left: 3px solid #5b46f5;
+        padding: 12px 16px;
+        border-radius: 6px;
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Política de Privacidade</h1>
+    <p class="meta">Extensão <strong>Slides ↔ ClickUp Live Panel</strong> · Grupo Sal · Atualizada em 20 de agosto de 2026</p>
+
+    <div class="box">
+      <strong>Resumo:</strong> a extensão funciona inteiramente dentro do seu navegador. Não existe
+      servidor nosso, não há coleta de estatísticas e nenhum dado é compartilhado com terceiros. As
+      únicas informações que saem do seu computador vão para o ClickUp, no seu nome, quando você usa
+      o painel.
+    </div>
+
+    <h2>Quem somos</h2>
+    <p>
+      A extensão é mantida pelo Grupo Sal para uso interno da equipe. Contato:
+      <a href="mailto:victor@gruposal.com.br">victor@gruposal.com.br</a>.
+    </p>
+
+    <h2>O que a extensão guarda no seu navegador</h2>
+    <ul>
+      <li>
+        <strong>Sua chave de acesso do ClickUp</strong> (o <em>Personal API Token</em>), guardada em
+        <code>chrome.storage.local</code>. Ela fica só neste navegador: nunca vai para
+        <code>chrome.storage.sync</code>, que sincronizaria com sua conta Google, e nunca é enviada
+        para nenhum lugar além de <code>api.clickup.com</code>.
+      </li>
+      <li>
+        <strong>Seu nome de usuário do ClickUp e o Workspace escolhido</strong>, para exibir quem está
+        conectado.
+      </li>
+      <li>
+        <strong>Uma memória local de qual task está vinculada a cada slide</strong> — o identificador
+        da apresentação, o do slide e a URL da task. Serve para o painel continuar funcionando no modo
+        de apresentação, quando as notas do apresentador ficam fora de alcance. Você pode apagar essa
+        memória a qualquer momento nas Opções da extensão.
+      </li>
+      <li>
+        <strong>A lista de pessoas do seu Workspace</strong> — nome, e-mail e foto de perfil que o
+        próprio ClickUp devolve. É o que permite escolher alguém na lista do <code>@</code> e atribuir
+        responsáveis sem digitar o nome exato. Fica guardada localmente por pouco tempo, apenas para
+        não repetir a mesma consulta a cada slide, e não é enviada para nenhum lugar além do próprio
+        ClickUp.
+      </li>
+      <li>
+        <strong>Suas preferências de exibição</strong> — se a lista de subtasks e a descrição ficam
+        abertas ou fechadas, a largura do painel e o modo de exibição escolhido. São ajustes de tela,
+        sem nada sobre você.
+      </li>
+    </ul>
+
+    <h2>O que a extensão lê</h2>
+    <ul>
+      <li>
+        <strong>As notas do apresentador do slide aberto</strong>, em
+        <code>docs.google.com/presentation</code>, procurando um endereço de task do ClickUp. Esse
+        conteúdo é lido na hora, dentro da página, e não é transmitido para lugar nenhum.
+      </li>
+      <li>
+        <strong>O endereço da aba do Google Slides</strong>, para saber qual apresentação e qual slide
+        estão em foco.
+      </li>
+      <li>
+        <strong>A página de configurações do ClickUp</strong>, e somente ela, no momento em que você
+        clica em "Conectar minha conta" — para reconhecer a chave de acesso que o ClickUp mostra e
+        poupar você de copiá-la à mão.
+      </li>
+    </ul>
+
+    <h2>O que sai do seu computador</h2>
+    <p>
+      Apenas as chamadas que você provoca, direto para <code>api.clickup.com</code>, autenticadas com
+      a sua chave: ler a task (inclusive a descrição, as subtasks e os comentários) do slide atual,
+      mudar status, alterar prazo, adicionar ou remover responsáveis, escrever, editar, resolver ou
+      apagar comentários e mencionar pessoas. É a mesma coisa que você faria dentro do ClickUp, com as
+      mesmas permissões da sua conta.
+    </p>
+    <p>
+      O uso desses dados pelo ClickUp é regido pela política de privacidade do próprio ClickUp.
+    </p>
+
+    <h2>O que a extensão NÃO faz</h2>
+    <ul>
+      <li>Não envia dados para servidores do Grupo Sal — não existe servidor no meio.</li>
+      <li>Não usa nenhuma ferramenta de análise, rastreamento ou publicidade.</li>
+      <li>Não vende, aluga nem compartilha dados com terceiros.</li>
+      <li>Não lê outras abas, outros sites, nem o conteúdo dos seus slides além das notas.</li>
+      <li>Não baixa nem executa código remoto: tudo que ela roda está dentro do pacote instalado.</li>
+    </ul>
+
+    <h2>Como apagar tudo</h2>
+    <p>
+      Nas Opções da extensão, "Desconectar" apaga a chave de acesso e "Limpar memória" apaga o vínculo
+      memorizado dos slides. Desinstalar a extensão remove todo o armazenamento local dela.
+    </p>
+
+    <h2>Mudanças</h2>
+    <p>
+      Se esta política mudar, a data no topo será atualizada e a nova versão passa a valer a partir da
+      publicação.
+    </p>
+  </body>
+</html>
